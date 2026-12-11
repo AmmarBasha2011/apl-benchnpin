@@ -1,0 +1,20 @@
+{
+  "name": "benchnpin",
+  "package": "benchnpin",
+  "version": "1.0.0",
+  "title": "مكتبة benchnpin للغة APL",
+  "description": "مكتبة benchnpin للغة APL. كلمات عربية للغة APL تلف حزمة benchnpin.",
+  "entry": "benchnpin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "benchnpin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "benchnpin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-benchnpin"
+}

@@ -1,0 +1,304 @@
+# مكتبة benchnpin للغة APL
+
+مكتبة benchnpin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `benchnpin`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل benchnpin
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد benchnpin
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `benchnpin`، فلازم تكون متسطبة:
+
+```
+pip install benchnpin
+```
+
+## الكلمات اللي بتضيفها
+
+**274 عنصراً عربياً** (الدوال: 254، الثوابت: 20).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `بينتشنبين_باسيلينيس_أساس_كلاس_أساس_بوليسي` | `benchnpin.baselines.base_class.BasePolicy` | دالة |
+| `بينتشنبين_باسيلينيس_أساس_كلاس_أساس_بوليسي_اكت` | `benchnpin.baselines.base_class.BasePolicy.act` | دالة |
+| `بينتشنبين_باسيلينيس_أساس_كلاس_أساس_بوليسي_ترين` | `benchnpin.baselines.base_class.BasePolicy.train` | دالة |
+| `بينتشنبين_باسيلينيس_أساس_كلاس_أساس_بوليسي_يفالوات` | `benchnpin.baselines.base_class.BasePolicy.evaluate` | دالة |
+| `بينتشنبين_كومون_أنواع_وبستاكل_نوع` | `benchnpin.common.types.ObstacleType` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_إنشاء_بوليجون_فروم_سطر` | `benchnpin.common.geometry.polygon.create_polygon_from_line` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_بولي_اري` | `benchnpin.common.geometry.polygon.poly_area` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_بولي_راديوس` | `benchnpin.common.geometry.polygon.poly_radius` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_بولي_سينترويد` | `benchnpin.common.geometry.polygon.poly_centroid` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_جينيرات_بودي_بوينتس_بوليجون` | `benchnpin.common.geometry.polygon.generate_body_points_polygon` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_جينيرات_بوليجون` | `benchnpin.common.geometry.polygon.generate_polygon` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_راديوس_من_جيراتيون_سكواريد` | `benchnpin.common.geometry.polygon.radius_of_gyration_squared` | دالة |
+| `بينتشنبين_كومون_جيوميتري_بوليجون_شرينك_ور_سويل_بوليجون` | `benchnpin.common.geometry.polygon.shrink_or_swell_polygon` | دالة |
+| `بينتشنبين_كومون_روبوت_روبوت` | `benchnpin.common.robot.Robot` | دالة |
+| `بينتشنبين_كومون_روبوت_روبوت_بلوت` | `benchnpin.common.robot.Robot.plot` | دالة |
+| `بينتشنبين_كومون_روبوت_روبوت_سيم` | `benchnpin.common.robot.Robot.sim` | دالة |
+| `بينتشنبين_كومون_روبوت_روبوت_قسّم_فيرتيسيس` | `benchnpin.common.robot.Robot.split_vertices` | دالة |
+| `بينتشنبين_كومون_روبوت_روبوت_كالك_تورن_راديوس` | `benchnpin.common.robot.Robot.calc_turn_radius` | دالة |
+| `بينتشنبين_كومون_سواث_جينيرات_سواث` | `benchnpin.common.swath.generate_swath` | دالة |
+| `بينتشنبين_كومون_سواث_دوّر_سواث` | `benchnpin.common.swath.rotate_swath` | دالة |
+| `بينتشنبين_كومون_سواث_عرض_سواث` | `benchnpin.common.swath.view_swath` | دالة |
+| `بينتشنبين_كومون_سواث_عرض_كل_سواثس` | `benchnpin.common.swath.view_all_swaths` | دالة |
+| `بينتشنبين_كومون_سواث_كومبوت_سواث_كوست` | `benchnpin.common.swath.compute_swath_cost` | دالة |
+| `بينتشنبين_كومون_شيب_شيب` | `benchnpin.common.ship.Ship` | دالة |
+| `بينتشنبين_كومون_شيب_شيب_بلوت` | `benchnpin.common.ship.Ship.plot` | دالة |
+| `بينتشنبين_كومون_شيب_شيب_سيم` | `benchnpin.common.ship.Ship.sim` | دالة |
+| `بينتشنبين_كومون_شيب_شيب_قسّم_فيرتيسيس` | `benchnpin.common.ship.Ship.split_vertices` | دالة |
+| `بينتشنبين_كومون_شيب_شيب_كالك_تورن_راديوس` | `benchnpin.common.ship.Ship.calc_turn_radius` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق` | `benchnpin.common.cost_map.CostMap` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_باونداري_كوست` | `benchnpin.common.cost_map.CostMap.boundary_cost` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_بلوت` | `benchnpin.common.cost_map.CostMap.plot` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_بوبولات_كوستماب` | `benchnpin.common.cost_map.CostMap.populate_costmap` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_جلب_وبس_فروم_بولي` | `benchnpin.common.cost_map.CostMap.get_obs_from_poly` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_جينيرات_وبستاكليس` | `benchnpin.common.cost_map.CostMap.generate_obstacles` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_حدّث` | `benchnpin.common.cost_map.CostMap.update` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_ريسامبل_فيرتيسيس` | `benchnpin.common.cost_map.CostMap.resample_vertices` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_كوست_طبّق_ساف_حالة_إلى_ديسك` | `benchnpin.common.cost_map.CostMap.save_state_to_disk` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_مين` | `benchnpin.common.cost_map.main` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي` | `benchnpin.common.cost_map_occ.CostMap_Occupancy` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_باونداري_كوست` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.boundary_cost` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_بلوت` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.plot` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_بوبولات_كوستماب` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.populate_costmap` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_جلب_وبس_فروم_بولي` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.get_obs_from_poly` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_جينيرات_وبستاكليس` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.generate_obstacles` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_حدّث` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.update` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_ريسامبل_فيرتيسيس` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.resample_vertices` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_كوست_طبّق_وكوبانسي_ساف_حالة_إلى_ديسك` | `benchnpin.common.cost_map_occ.CostMap_Occupancy.save_state_to_disk` | دالة |
+| `بينتشنبين_كومون_كوست_طبّق_وك_مين` | `benchnpin.common.cost_map_occ.main` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_DP` | `benchnpin.common.controller.dp.DP` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_DP_جلب_سيتبوينت` | `benchnpin.common.controller.dp.DP.get_setpoint` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_DP_يديل_كونترول` | `benchnpin.common.controller.dp.DP.ideal_control` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_PID` | `benchnpin.common.controller.dp.PID` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_تارجيت_كاورس` | `benchnpin.common.controller.dp.TargetCourse` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_تارجيت_كاورس_ادفانك` | `benchnpin.common.controller.dp.TargetCourse.advance` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_تارجيت_كاورس_حدّث` | `benchnpin.common.controller.dp.TargetCourse.update` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_تارجيت_كاورس_سيرتش_تارجيت_فهرس` | `benchnpin.common.controller.dp.TargetCourse.search_target_index` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_تارجيت_كاورس_ينيت_سيتبوينت` | `benchnpin.common.controller.dp.TargetCourse.init_setpoint` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_حالة` | `benchnpin.common.controller.dp.State` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_حالة_جلب_جلوبال_فيلوسيتي` | `benchnpin.common.controller.dp.State.get_global_velocity` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_حالة_حدّث` | `benchnpin.common.controller.dp.State.update` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_حالة_حدّث_بوس` | `benchnpin.common.controller.dp.State.update_pose` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_حالة_ليميتس` | `benchnpin.common.controller.dp.State.limits` | دالة |
+| `بينتشنبين_كومون_كونترولير_دب_حالة_ينتيجرات` | `benchnpin.common.controller.dp.State.integrate` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري` | `benchnpin.common.metrics.base_metric.BaseMetric` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_بلوت_الجس_سكور` | `benchnpin.common.metrics.base_metric.BaseMetric.plot_algs_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_بلوت_الجس_سكوريس` | `benchnpin.common.metrics.base_metric.BaseMetric.plot_algs_scores` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_بلوت_الجس_سكوريس_تاسك_دريفين` | `benchnpin.common.metrics.base_metric.BaseMetric.plot_algs_scores_task_driven` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_بلوت_سكوريس` | `benchnpin.common.metrics.base_metric.BaseMetric.plot_scores` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_حدّث` | `benchnpin.common.metrics.base_metric.BaseMetric.update` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_ريسيت` | `benchnpin.common.metrics.base_metric.BaseMetric.reset` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_كومبوت_يفورت_سكور` | `benchnpin.common.metrics.base_metric.BaseMetric.compute_effort_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_أساس_متري_أساس_متري_كومبوت_يفيسينسي_سكور` | `benchnpin.common.metrics.base_metric.BaseMetric.compute_efficiency_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_بوكس_بوشينج_متري_بوكس_ديليفيري_متري` | `benchnpin.common.metrics.box_pushing_metric.BoxDeliveryMetric` | دالة |
+| `بينتشنبين_كومون_ميتريكس_بوكس_بوشينج_متري_بوكس_ديليفيري_متري_حدّث` | `benchnpin.common.metrics.box_pushing_metric.BoxDeliveryMetric.update` | دالة |
+| `بينتشنبين_كومون_ميتريكس_بوكس_بوشينج_متري_بوكس_ديليفيري_متري_ريسيت` | `benchnpin.common.metrics.box_pushing_metric.BoxDeliveryMetric.reset` | دالة |
+| `بينتشنبين_كومون_ميتريكس_بوكس_بوشينج_متري_بوكس_ديليفيري_متري_كومبوت_يفورت_سكور` | `benchnpin.common.metrics.box_pushing_metric.BoxDeliveryMetric.compute_effort_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_بوكس_بوشينج_متري_بوكس_ديليفيري_متري_كومبوت_يفيسينسي_سكور` | `benchnpin.common.metrics.box_pushing_metric.BoxDeliveryMetric.compute_efficiency_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_تاسك_دريفين_متري_تاسك_دريفين_متري` | `benchnpin.common.metrics.task_driven_metric.TaskDrivenMetric` | دالة |
+| `بينتشنبين_كومون_ميتريكس_تاسك_دريفين_متري_تاسك_دريفين_متري_حدّث` | `benchnpin.common.metrics.task_driven_metric.TaskDrivenMetric.update` | دالة |
+| `بينتشنبين_كومون_ميتريكس_تاسك_دريفين_متري_تاسك_دريفين_متري_ريسيت` | `benchnpin.common.metrics.task_driven_metric.TaskDrivenMetric.reset` | دالة |
+| `بينتشنبين_كومون_ميتريكس_تاسك_دريفين_متري_تاسك_دريفين_متري_كومبوت_مست_كوست_فور_سوكسيسفول_بوكسيس` | `benchnpin.common.metrics.task_driven_metric.TaskDrivenMetric.compute_mst_cost_for_successful_boxes` | دالة |
+| `بينتشنبين_كومون_ميتريكس_تاسك_دريفين_متري_تاسك_دريفين_متري_كومبوت_يفورت_سكور` | `benchnpin.common.metrics.task_driven_metric.TaskDrivenMetric.compute_effort_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_تاسك_دريفين_متري_تاسك_دريفين_متري_كومبوت_يفيسينسي_سكور` | `benchnpin.common.metrics.task_driven_metric.TaskDrivenMetric.compute_efficiency_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_شيب_يك_متري_شيب_يك_متري` | `benchnpin.common.metrics.ship_ice_metric.ShipIceMetric` | دالة |
+| `بينتشنبين_كومون_ميتريكس_شيب_يك_متري_شيب_يك_متري_حدّث` | `benchnpin.common.metrics.ship_ice_metric.ShipIceMetric.update` | دالة |
+| `بينتشنبين_كومون_ميتريكس_شيب_يك_متري_شيب_يك_متري_ريسيت` | `benchnpin.common.metrics.ship_ice_metric.ShipIceMetric.reset` | دالة |
+| `بينتشنبين_كومون_ميتريكس_شيب_يك_متري_شيب_يك_متري_كومبوت_يفورت_سكور` | `benchnpin.common.metrics.ship_ice_metric.ShipIceMetric.compute_effort_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_شيب_يك_متري_شيب_يك_متري_كومبوت_يفيسينسي_سكور` | `benchnpin.common.metrics.ship_ice_metric.ShipIceMetric.compute_efficiency_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_ماز_نامو_متري_ماز_نامو_متري` | `benchnpin.common.metrics.maze_namo_metric.MazeNamoMetric` | دالة |
+| `بينتشنبين_كومون_ميتريكس_ماز_نامو_متري_ماز_نامو_متري_حدّث` | `benchnpin.common.metrics.maze_namo_metric.MazeNamoMetric.update` | دالة |
+| `بينتشنبين_كومون_ميتريكس_ماز_نامو_متري_ماز_نامو_متري_ريسيت` | `benchnpin.common.metrics.maze_namo_metric.MazeNamoMetric.reset` | دالة |
+| `بينتشنبين_كومون_ميتريكس_ماز_نامو_متري_ماز_نامو_متري_كومبوت_يفورت_سكور` | `benchnpin.common.metrics.maze_namo_metric.MazeNamoMetric.compute_effort_score` | دالة |
+| `بينتشنبين_كومون_ميتريكس_ماز_نامو_متري_ماز_نامو_متري_كومبوت_يفيسينسي_سكور` | `benchnpin.common.metrics.maze_namo_metric.MazeNamoMetric.compute_efficiency_score` | دالة |
+| `بينتشنبين_كومون_وتيلس_بريوريتي_كويوي_بريوريتي_كويوي` | `benchnpin.common.utils.priority_queue.PriorityQueue` | دالة |
+| `بينتشنبين_كومون_وتيلس_بريوريتي_كويوي_بريوريتي_كويوي_جلب_عنصر` | `benchnpin.common.utils.priority_queue.PriorityQueue.get_item` | دالة |
+| `بينتشنبين_كومون_وتيلس_بريوريتي_كويوي_بريوريتي_كويوي_حدّث` | `benchnpin.common.utils.priority_queue.PriorityQueue.update` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت` | `benchnpin.common.utils.plot_area_clear.Plot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_أضف_شيب_باتش` | `benchnpin.common.utils.plot_area_clear.Plot.add_ship_patch` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_أغلق` | `benchnpin.common.utils.plot_area_clear.Plot.close` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_إنشاء_نود_بلوت` | `benchnpin.common.utils.plot_area_clear.Plot.create_node_plot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_اجريجات_نوديس` | `benchnpin.common.utils.plot_area_clear.Plot.aggregate_nodes` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_انيمات_سيم` | `benchnpin.common.utils.plot_area_clear.Plot.animate_sim` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_انيمات_طبّق` | `benchnpin.common.utils.plot_area_clear.Plot.animate_map` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_جلب_سيم_ارتيستس` | `benchnpin.common.utils.plot_area_clear.Plot.get_sim_artists` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_حدّث_روبوت` | `benchnpin.common.utils.plot_area_clear.Plot.update_robot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_حدّث_طبّق` | `benchnpin.common.utils.plot_area_clear.Plot.update_map` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_حدّث_مسار` | `benchnpin.common.utils.plot_area_clear.Plot.update_path` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_حدّث_مسار_سكاتير` | `benchnpin.common.utils.plot_area_clear.Plot.update_path_scatter` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_حدّث_وبستاكليس` | `benchnpin.common.utils.plot_area_clear.Plot.update_obstacles` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_ساف` | `benchnpin.common.utils.plot_area_clear.Plot.save` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_شو_بريمس` | `benchnpin.common.utils.plot_area_clear.Plot.show_prims` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_اري_امسح_بلوت_شو_بريمس_فروم_نوديس_يدجيس` | `benchnpin.common.utils.plot_area_clear.Plot.show_prims_from_nodes_edges` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت` | `benchnpin.common.utils.plot.Plot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_أضف_شيب_باتش` | `benchnpin.common.utils.plot.Plot.add_ship_patch` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_أغلق` | `benchnpin.common.utils.plot.Plot.close` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_إنشاء_نود_بلوت` | `benchnpin.common.utils.plot.Plot.create_node_plot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_اجريجات_نوديس` | `benchnpin.common.utils.plot.Plot.aggregate_nodes` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_انيمات_سيم` | `benchnpin.common.utils.plot.Plot.animate_sim` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_انيمات_طبّق` | `benchnpin.common.utils.plot.Plot.animate_map` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_جلب_سيم_ارتيستس` | `benchnpin.common.utils.plot.Plot.get_sim_artists` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_حدّث_روبوت` | `benchnpin.common.utils.plot.Plot.update_robot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_حدّث_طبّق` | `benchnpin.common.utils.plot.Plot.update_map` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_حدّث_مسار` | `benchnpin.common.utils.plot.Plot.update_path` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_حدّث_مسار_سكاتير` | `benchnpin.common.utils.plot.Plot.update_path_scatter` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_حدّث_وبستاكليس` | `benchnpin.common.utils.plot.Plot.update_obstacles` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_ساف` | `benchnpin.common.utils.plot.Plot.save` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_شو_بريمس` | `benchnpin.common.utils.plot.Plot.show_prims` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بلوت_شو_بريمس_فروم_نوديس_يدجيس` | `benchnpin.common.utils.plot.Plot.show_prims_from_nodes_edges` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت` | `benchnpin.common.utils.plot_pushing.Plot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_أضف_شيب_باتش` | `benchnpin.common.utils.plot_pushing.Plot.add_ship_patch` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_أغلق` | `benchnpin.common.utils.plot_pushing.Plot.close` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_إنشاء_نود_بلوت` | `benchnpin.common.utils.plot_pushing.Plot.create_node_plot` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_اجريجات_نوديس` | `benchnpin.common.utils.plot_pushing.Plot.aggregate_nodes` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_انيمات_سيم` | `benchnpin.common.utils.plot_pushing.Plot.animate_sim` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_انيمات_طبّق` | `benchnpin.common.utils.plot_pushing.Plot.animate_map` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_بلوت_ماز` | `benchnpin.common.utils.plot_pushing.Plot.plot_maze` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_جلب_سيم_ارتيستس` | `benchnpin.common.utils.plot_pushing.Plot.get_sim_artists` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_حدّث_شيب` | `benchnpin.common.utils.plot_pushing.Plot.update_ship` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_حدّث_طبّق` | `benchnpin.common.utils.plot_pushing.Plot.update_map` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_حدّث_مسار` | `benchnpin.common.utils.plot_pushing.Plot.update_path` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_حدّث_مسار_سكاتير` | `benchnpin.common.utils.plot_pushing.Plot.update_path_scatter` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_حدّث_وبستاكليس` | `benchnpin.common.utils.plot_pushing.Plot.update_obstacles` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_ساف` | `benchnpin.common.utils.plot_pushing.Plot.save` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_شو_بريمس` | `benchnpin.common.utils.plot_pushing.Plot.show_prims` | دالة |
+| `بينتشنبين_كومون_وتيلس_بلوت_بوشينج_بلوت_شو_بريمس_فروم_نوديس_يدجيس` | `benchnpin.common.utils.plot_pushing.Plot.show_prims_from_nodes_edges` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير` | `benchnpin.common.utils.renderer.Renderer` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_أضف_تيليوب_باثس` | `benchnpin.common.utils.renderer.Renderer.add_teleop_paths` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_أغلق` | `benchnpin.common.utils.renderer.Renderer.close` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_إلى_بيجام` | `benchnpin.common.utils.renderer.Renderer.to_pygame` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_حدّث_مسار` | `benchnpin.common.utils.renderer.Renderer.update_path` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ديسبلي_بلانيد_مسار` | `benchnpin.common.utils.renderer.Renderer.display_planned_path` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ديسبلي_تيليوب_باثس` | `benchnpin.common.utils.renderer.Renderer.display_teleop_paths` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ديسبلي_جول_بوينت` | `benchnpin.common.utils.renderer.Renderer.display_goal_point` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ديسبلي_جول_ريجيون` | `benchnpin.common.utils.renderer.Renderer.display_goal_region` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ديسبلي_جول_سطر` | `benchnpin.common.utils.renderer.Renderer.display_goal_line` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ديسبلي_كليرانك_باونداري` | `benchnpin.common.utils.renderer.Renderer.display_clearance_boundary` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ريسيت` | `benchnpin.common.utils.renderer.Renderer.reset` | دالة |
+| `بينتشنبين_كومون_وتيلس_رينديرير_رينديرير_ريندير` | `benchnpin.common.utils.renderer.Renderer.render` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_إنشاء_اجينت` | `benchnpin.common.utils.sim_utils.create_agent` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_إنشاء_بوليجون` | `benchnpin.common.utils.sim_utils.create_polygon` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_إنشاء_ستاتيك` | `benchnpin.common.utils.sim_utils.create_static` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_إنشاء_كورنيرس` | `benchnpin.common.utils.sim_utils.create_corners` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_جلب_كولور` | `benchnpin.common.utils.sim_utils.get_color` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_جينيرات_سيم_اجينت` | `benchnpin.common.utils.sim_utils.generate_sim_agent` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_جينيرات_سيم_باوندس` | `benchnpin.common.utils.sim_utils.generate_sim_bounds` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_جينيرات_سيم_كوبيس` | `benchnpin.common.utils.sim_utils.generate_sim_cubes` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_جينيرات_سيم_كورنيرس` | `benchnpin.common.utils.sim_utils.generate_sim_corners` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_جينيرات_سيم_ماز` | `benchnpin.common.utils.sim_utils.generate_sim_maze` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_جينيرات_سيم_وبس` | `benchnpin.common.utils.sim_utils.generate_sim_obs` | دالة |
+| `بينتشنبين_كومون_وتيلس_سيم_وتيلس_سيمولات_شيب_يك_كوليسيون` | `benchnpin.common.utils.sim_utils.simulate_ship_ice_collision` | دالة |
+| `بينتشنبين_كومون_وتيلس_هاشماب_هاش_طبّق` | `benchnpin.common.utils.hashmap.HashMap` | دالة |
+| `بينتشنبين_كومون_وتيلس_هاشماب_هاش_طبّق_أضف` | `benchnpin.common.utils.hashmap.HashMap.add` | دالة |
+| `بينتشنبين_كومون_وتيلس_هاشماب_هاش_طبّق_إلى_قاموس` | `benchnpin.common.utils.hashmap.HashMap.to_dict` | دالة |
+| `بينتشنبين_كومون_وتيلس_هاشماب_هاش_طبّق_اسحب` | `benchnpin.common.utils.hashmap.HashMap.pop` | دالة |
+| `بينتشنبين_كومون_وتيلس_هاشماب_هاش_طبّق_فروم_بوينتس` | `benchnpin.common.utils.hashmap.HashMap.from_points` | دالة |
+| `بينتشنبين_كومون_وتيلس_هاشماب_هاش_طبّق_كويري` | `benchnpin.common.utils.hashmap.HashMap.query` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_دوت_قاموس` | `benchnpin.common.utils.utils.DotDict` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_دوت_قاموس_إلى_دوت_قاموس` | `benchnpin.common.utils.utils.DotDict.to_dot_dict` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_دوت_قاموس_إلى_قاموس` | `benchnpin.common.utils.utils.DotDict.to_dict` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_دوت_قاموس_حمّل_فروم_ملف` | `benchnpin.common.utils.utils.DotDict.load_from_file` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_روتاتيون_ماتريكس` | `benchnpin.common.utils.utils.rotation_matrix` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_ريسامبل_مسار` | `benchnpin.common.utils.utils.resample_path` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_سكال_اكسيس_لابيلس` | `benchnpin.common.utils.utils.scale_axis_labels` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_سيتوب_لوجير` | `benchnpin.common.utils.utils.setup_logger` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار` | `benchnpin.common.utils.utils.Path` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار_حدّث` | `benchnpin.common.utils.utils.Path.update` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار_حدّث_وك_ديف` | `benchnpin.common.utils.utils.Path.update_occDiff` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار_كلوسيست_ديستانك` | `benchnpin.common.utils.utils.Path.closest_distance` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار_كليب_مسار` | `benchnpin.common.utils.utils.Path.clip_path` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار_كومبوت_سوباث_كوست` | `benchnpin.common.utils.utils.Path.compute_subpath_cost` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار_كومبوت_هوريزونتال_دريفت` | `benchnpin.common.utils.utils.Path.compute_horizontal_drift` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_مسار_ينتيربولات_كوست` | `benchnpin.common.utils.utils.Path.interpolate_cost` | دالة |
+| `بينتشنبين_كومون_وتيلس_وتيلس_هيدينج_إلى_ورلد_فرام` | `benchnpin.common.utils.utils.heading_to_world_frame` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_جلوبال_جول_بوينت_ديست_ترانسفورم` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.global_goal_point_dist_transform` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_جلوبال_جول_ديست_ترانسفورم` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.global_goal_dist_transform` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_جلوبال_ورينتاتيون_طبّق` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.global_orientation_map` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_كومبوت_جول_بوينت_يماج` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.compute_goal_point_image` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_كومبوت_جول_يماج` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.compute_goal_image` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_كومبوت_شيب_فوتبرينت` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.compute_ship_footprint` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_كومبوت_شيب_فوتبرينت_بلانير` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.compute_ship_footprint_planner` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_كومبوت_كون_جريدماب` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.compute_con_gridmap` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_كومبوت_وك_يمج` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.compute_occ_img` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_كومبوت_وك_يمج_والس` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.compute_occ_img_walls` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_يجو_عرض_جول_ديست_ترانسفورم` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.ego_view_goal_dist_transform` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_يجو_عرض_طبّق_ماز` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.ego_view_map_maze` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_يجو_عرض_فوتبرينت` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.ego_view_footprint` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_يجو_عرض_وبستاكل_طبّق` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.ego_view_obstacle_map` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_وكوبانسي_طبّق_وكوبانسي_جريد_يجو_عرض_ورينتاتيون_طبّق` | `benchnpin.common.occupancy_grid.occupancy_map.OccupancyGrid.ego_view_orientation_map` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_باونداري_كوست` | `benchnpin.common.occupancy_grid.ice_model_utils.boundary_cost` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_جلب_باونداري_طبّق` | `benchnpin.common.occupancy_grid.ice_model_utils.get_boundary_map` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_حدّث_كوستماب` | `benchnpin.common.occupancy_grid.ice_model_utils.update_costmap` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_ستيتش_نافذة` | `benchnpin.common.occupancy_grid.ice_model_utils.stitch_window` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_عرض_سواث` | `benchnpin.common.occupancy_grid.ice_model_utils.view_swath` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_كروب_نافذة` | `benchnpin.common.occupancy_grid.ice_model_utils.crop_window` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_كومبوت_شيب_فوتبرينت_بلانير` | `benchnpin.common.occupancy_grid.ice_model_utils.compute_ship_footprint_planner` | دالة |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_ينكود_سواث` | `benchnpin.common.occupancy_grid.ice_model_utils.encode_swath` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_أدنى_وبس_ديست` | `benchnpin.common.evaluation.metrics.min_obs_dist` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_إجمالي_ورك_دون` | `benchnpin.common.evaluation.metrics.total_work_done` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_تراكينج_خطأ` | `benchnpin.common.evaluation.metrics.tracking_error` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_فيلوسيتي_سموثنيس` | `benchnpin.common.evaluation.metrics.velocity_smoothness` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_كورفاتور` | `benchnpin.common.evaluation.metrics.curvature` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_مسار_سموثنيس` | `benchnpin.common.evaluation.metrics.path_smoothness` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_مسار_طول` | `benchnpin.common.evaluation.metrics.path_length` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_وبس_إلى_جول_فرق` | `benchnpin.common.evaluation.metrics.obs_to_goal_difference` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_وبس_وكوبانسي` | `benchnpin.common.evaluation.metrics.obs_occupancy` | دالة |
+| `بينتشنبين_كومون_يفالواتيون_ميتريكس_يوكليد_ديست` | `benchnpin.common.evaluation.metrics.euclid_dist` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_أغلق` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.close` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_جينيرات_وبسيرفاتيون` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.generate_observation` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_جينيرات_وبسيرفاتيون_لو_ديم` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.generate_observation_low_dim` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_حدّث_مسار` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.update_path` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_ريسيت` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.reset` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_ريندير` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.render` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_ستيب` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.step` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_سجل_وبسيرفاتيون` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.log_observation` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_ينيت_شيب_يك_سيم` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.init_ship_ice_sim` | دالة |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_شيب_يك_ينف_ينيت_شيب_يك_ينف` | `benchnpin.environments.ship_ice_nav.ship_ice_env.ShipIceEnv.init_ship_ice_env` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_أغلق` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.close` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_جلب_ديستانك_قيمة` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.get_distance_value` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_جول_هل_ريتشيد` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.goal_is_reached` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_جينيرات_وبستاكليس` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.generate_obstacles` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_جينيرات_وبسيرفاتيون` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.generate_observation` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_جينيرات_وبسيرفاتيون_لو_ديم` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.generate_observation_low_dim` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_حدّث_مسار` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.update_path` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_راندوميز_وبستاكليس` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.randomize_obstacles` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_ريسيت` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.reset` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_ريندير` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.render` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_ستيب` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.step` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_سجل_وبسيرفاتيون` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.log_observation` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_كونستروكت_ماز_والس` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.construct_maze_walls` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_ينيت_ماز_NAMO_سيم` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.init_maze_NAMO_sim` | دالة |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_ماز_NAMO_ينيت_ماز_NAMO_ينف` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.MazeNAMO.init_maze_NAMO_env` | دالة |
+| `بينتشنبين_كومون_سواث_مخزّن_SWATH` | `benchnpin.common.swath.CACHED_SWATH` | ثابت |
+| `بينتشنبين_كومون_كوست_طبّق_MAX_COST` | `benchnpin.common.cost_map.MAX_COST` | ثابت |
+| `بينتشنبين_كومون_كوست_طبّق_وك_MAX_COST` | `benchnpin.common.cost_map_occ.MAX_COST` | ثابت |
+| `بينتشنبين_كومون_وتيلس_وتيلس_M_2_PI` | `benchnpin.common.utils.utils.M__2_PI` | ثابت |
+| `بينتشنبين_كومون_وكوبانسي_جريد_يك_موديل_وتيلس_MAX_COST` | `benchnpin.common.occupancy_grid.ice_model_utils.MAX_COST` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_YAW_كونسترينت_بينالتي` | `benchnpin.environments.ship_ice_nav.ship_ice_env.YAW_CONSTRAINT_PENALTY` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_باونداري_بينالتي` | `benchnpin.environments.ship_ice_nav.ship_ice_env.BOUNDARY_PENALTY` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_شيب_يك_ناف_شيب_يك_ينف_تيرمينال_ريوارد` | `benchnpin.environments.ship_ice_nav.ship_ice_env.TERMINAL_REWARD` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_LEFT` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.LEFT` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_OTHER` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.OTHER` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_RIGHT` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.RIGHT` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_SMALL_LEFT` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.SMALL_LEFT` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_SMALL_RIGHT` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.SMALL_RIGHT` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_STOP` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.STOP` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_STOP_تورنينج` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.STOP_TURNING` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_YAW_كونسترينت_بينالتي` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.YAW_CONSTRAINT_PENALTY` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_باكوارد` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.BACKWARD` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_باونداري_بينالتي` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.BOUNDARY_PENALTY` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_تيرمينال_ريوارد` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.TERMINAL_REWARD` | ثابت |
+| `بينتشنبين_ينفيرونمينتس_ماز_NAMO_ماز_NAMO_ينف_فوروارد` | `benchnpin.environments.maze_NAMO.maze_NAMO_env.FORWARD` | ثابت |
